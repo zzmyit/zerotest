@@ -1,5 +1,5 @@
 zerops:
-  - setup: nodejsargo
+  - setup: nodejsapp
     build:
       base: alpine/nodejs@22
       buildCommands:
